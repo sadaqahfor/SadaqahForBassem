@@ -16,9 +16,9 @@ const adhkar = [
   "اللهم ارحم موتانا وموتى المسلمين"
 ];
 
-// أدعية خاصة بالأستاذ أكرم قصراوي رحمه الله
+// أدعية خاصة بالمرحوم باسم قصراوي رحمه الله
 const fatherDuas = [
-  "اللهم ارحم اكرم قصراوي",
+  "اللهم ارحم باسم قصراوي واغفر له",
   "اللهم اجعل قبره روضة من رياض الجنة",
   "اللهم أسكنه الفردوس الأعلى",
   "اللهم آنس وحشته ونوّر قبره",
@@ -45,7 +45,8 @@ const singleCountAdhkar = [
 
 const allAdhkar = [...adhkar, ...fatherDuas];
 
-const STORAGE_KEY = "tasbih-akram-state-v1";
+// مفتاح تخزين مستقل لمشروع المرحوم باسم قصراوي
+const STORAGE_KEY = "tasbih-bassem-qassrawi-state-v1";
 
 const grid = document.getElementById("tasbihGrid");
 const fatherGrid = document.getElementById("fatherDuasGrid");
